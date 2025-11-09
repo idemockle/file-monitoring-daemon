@@ -1,0 +1,7 @@
+[Unit]
+Description=sync-software-tracking
+
+[Service]
+Type=oneshot
+ExecStart=bash /home/iankent/.local/bin/sync-software-tracking.sh
+User=iankent

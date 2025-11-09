@@ -1,0 +1,5 @@
+[Path]
+PathModified=/home/iankent/software_tracking_endeavouros/installed_software.yml
+
+[Install]
+WantedBy=multi-user.target
